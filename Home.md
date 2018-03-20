@@ -2,7 +2,7 @@
 
 ***
 ## Categories
-* [Security](#github_security)
+* [Security](https://github.com/FreeDays/OrbitalJS/wiki/OrbitalJS-Wikipedia-%7C-Security-Functions,-Methods-&-Objects)
 * [Design](#github_design)
 * [Programming](#github_programming)
 
