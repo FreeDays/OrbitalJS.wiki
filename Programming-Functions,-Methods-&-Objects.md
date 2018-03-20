@@ -1,0 +1,11 @@
+### Functions
+* [e();](#e)
+* [plus();](#plus)
+* [minus();](#minus)
+* [subtract();](#subtract)
+* [divide();](#divide)
+* [sqrt();](#sqrt)
+* [pow();](#pow)
+* [random();](#random)
+* [Countdown();](#countdown)
+* [interval();](#interval)
