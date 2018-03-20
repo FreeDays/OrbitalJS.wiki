@@ -4,7 +4,7 @@
 ## Categories
 * [Security](https://github.com/FreeDays/OrbitalJS/wiki/OrbitalJS-Wikipedia-%7C-Security-Functions,-Methods-&-Objects)
 * [Design](https://github.com/FreeDays/OrbitalJS/wiki/Designing-Functions,-Methods-&-Objects)
-* [Programming](#github_programming)
+* [Programming](https://github.com/FreeDays/OrbitalJS/wiki/Programming-Functions,-Methods-&-Objects)
 
 ## FAQ
 ### What's OrbitalJS?
