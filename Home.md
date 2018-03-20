@@ -1,6 +1,11 @@
 # OrbitalJS _**Wikipedia**_
 
 ***
+## Categories
+* [Security](#github_security)
+* [Design](#github_design)
+* [Programming](#github_programming)
+
 ## FAQ
 ### What's OrbitalJS?
 _OrbitalJS is a free open-source JavaScript library. My milestone is to make JavaScript easier for newbies and developers. OrbitalJS is lightweight, fast and easy to use for every newbie or even experienced developer._
