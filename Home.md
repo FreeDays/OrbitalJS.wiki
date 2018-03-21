@@ -1,6 +1,6 @@
 # OrbitalJS _**Wikipedia**_
 
-![](https://s18.postimg.org/9zydzn0a1/if_circle-question_2914424_1.png) [Getting Started](#gtstrtd)
+![](https://s18.postimg.org/9zydzn0a1/if_circle-question_2914424_1.png) [Getting Started](https://github.com/FreeDays/OrbitalJS/wiki/Getting-Started-Guide)
 ***
 
 ## Categories
