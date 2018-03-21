@@ -38,4 +38,4 @@ The process is same as before, but your tag will be `<script src = "link"></scri
 If you have orbital.min.js in folder leveled upper than your document, just add `../` , if leveled upper two times than your document, only double the characters - `../../` and so on.
 
 ## Step 3 Which functions to use?
-Take a look on our main page of [OrbitalJS Wikipedia](#wiki), pick category of functions and read definition of all functions.
+Take a look on our main page of [OrbitalJS Wikipedia](https://github.com/FreeDays/OrbitalJS/wiki), pick category of functions and read definition of all functions.
