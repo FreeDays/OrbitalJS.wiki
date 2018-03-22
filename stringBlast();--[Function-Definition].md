@@ -11,11 +11,10 @@ Blasts the string with random letter change. The system of changing is everytime
 ## Examples
 **1. Alert blasted name** (Easy)
 
-`window.onload = function() {`
-
-`alert(stringBlast("Chandra Louise"));`
-
-`};`
-
+```javascript
+window.onload = function() {
+   alert(stringBlast("Chandra Louise"));
+}; 
+```
 ## Known bugs
 _Nothing to fix here_
