@@ -11,11 +11,10 @@ Function returns pair of random letter and number in given length. This function
 ## Examples
 **1. Print pair to element with id description** (Easy)
 
-`window.onload = function() {`
-
-`e("#description").innerHTML = r_str(5);`
-
-`};`
-
+```javascript
+window.onload = function() {
+   e("#description").innerHTML = r_str(5);
+};
+```
 ## Known bugs
 _Nothing to fix here_
