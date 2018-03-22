@@ -3,7 +3,7 @@
 * [cookie.value();](#cookievalue)
 
 ## Functions
-* [stringBlast();](#stringblast)
+* [stringBlast();](https://github.com/FreeDays/OrbitalJS/wiki/stringBlast();--%5BFunction-Definition%5D)
 * [r_str();](#rstr)
 * [generateClass();](#genclass)
 * [url_type();](#urltype)
