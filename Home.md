@@ -8,7 +8,7 @@
 * [Design](https://github.com/FreeDays/OrbitalJS/wiki/Designing-Functions,-Methods-&-Objects)
 * [Programming](https://github.com/FreeDays/OrbitalJS/wiki/Programming-Functions,-Methods-&-Objects)
 
-## Coming Soon
+## Next Update
 * AJAX Requests
 ## FAQ
 ### What's OrbitalJS?
