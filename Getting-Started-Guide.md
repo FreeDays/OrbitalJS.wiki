@@ -14,24 +14,17 @@ If you don't know what to do, just click on yellow copy button.
 If you've copied link to OrbitalJS on the webpage, just add it after `<head>` and before `</head>` tag in your document.
 Example: 
 
-`<!DOCTYPE html>`
-
-`<html>`
-
-`<head>`
-
-`<title>Example HTML Document</title>`
-
-`<script src = "https://iijt.eu/orbital.min.js"></script>`
-
-`</head>`
-
-`<body>`
-
-`</body>`
-
-`</html>`
-
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Example HTML Document</title>
+<script src = "https://iijt.eu/orbital.min.js"></script>
+</head>
+<body>
+</body>
+</html>
+```
 ### Downloaded Script
 If you've downloaded OrbitalJS from the webpage, ensure if you've placed unzipped file to correct place.
 The process is same as before, but your tag will be `<script src = "link"></script>` where link will be replaced with directions to orbital.min.js
