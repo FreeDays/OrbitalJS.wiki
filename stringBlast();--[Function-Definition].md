@@ -16,5 +16,7 @@ window.onload = function() {
    alert(stringBlast("Chandra Louise"));
 }; 
 ```
+**[2. Live Example](https://www.iijt.eu/Examples/stringBlast.html)**
+
 ## Known bugs
 _Nothing to fix here_
