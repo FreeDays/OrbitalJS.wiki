@@ -1,6 +1,6 @@
 # Get started with OrbitalJS
 
-If you want to use OrbitalJS, but you don't know how to, read these **3 easy steps**
+If you want to use OrbitalJS, but you don't know how, read these **3 easy steps**
 
 ## Step 1
 
