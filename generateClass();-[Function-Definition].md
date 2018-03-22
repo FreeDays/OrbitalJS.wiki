@@ -17,5 +17,7 @@ for (var i = 0; i < classes.length; i++) {
    classes[i].className = generateClass(8);
 }
 ```
+
+**[2. Live Example](https://www.iijt.eu/Examples/generateclass.html)**
 ## Known bugs
 _Nothing to fix here_
