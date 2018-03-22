@@ -1,6 +1,6 @@
 ## stringBlast(_**string**_);
 * **_string_** - String to encode
-
+* **_return_** - Returns encoded string
 
 ***
 ### [IMPORTANT] - Please note that this function is for low-level encoding. It's recommended to encode only basic informations such as names, phone numbers or description of something. If you wish to use this function for passwords or credit card details, only on your own responsibility.
