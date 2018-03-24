@@ -20,10 +20,10 @@ Color Support | Example |
 |NCol |
 
 ## Examples
-**1. Print type of url in console** (Easy)
+**1. Colorize element with id text** (Easy)
 
 ```javascript
-console.log(url_type("https://www.github.com"));
+textColor(e("#text"), "#00FFFF");
 ```
 ## Known bugs
 _Nothing to fix here_
