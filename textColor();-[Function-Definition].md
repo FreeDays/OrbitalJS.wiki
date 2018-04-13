@@ -15,9 +15,9 @@ Color Support | Example |
 |RGB | rgb(255,255,255); |
 |RGBA | rgba(0,0,0,0); |
 |HSL | hsl(20,20,20); |
-|HWB |
-|CMYK |
-|NCol |
+|HWB | hwb(0,0%,0%); |
+|CMYK | cmyk(100%,0%,0%,0%); |
+|NCol | R0,0%,0% |
 
 ## Examples
 **1. Colorize element with id text** (Easy)
